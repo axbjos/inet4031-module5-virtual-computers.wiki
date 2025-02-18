@@ -14,6 +14,6 @@ Please make sure you submit everything asked for!
 
 ## LAB 5 - STEP 1 - SUBMISSION ITEM #1:
 
-Create a new Word Document and add the required screen shots to that document.  Give the document a descriptive name. 
+Create a new Word Document and add all required screen shots in this lab to that document.  Give the document a descriptive name. 
 
-Add a screenshot to your document showing that you are accessing and logged into the VM using an SSH connection using either the Windows Terminal or MacOS Terminal.  
+**Add a screenshot** to your document showing that you are accessing and logged into the VM using an SSH connection using either the Windows Terminal or MacOS Terminal.  
