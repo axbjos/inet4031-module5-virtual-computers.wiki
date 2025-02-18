@@ -109,7 +109,7 @@ Using this directory structure practice each of the commands in the Command Line
 
 Clearly demonstrate what the command does.
 
-LAB 5 - STEP 2 - SUBMISSION ITEM #3
+## LAB 5 - STEP 2 - SUBMISSION ITEM #3
 
 In your terminal copy all of the output from all of the commands you ran and past them NEATLY into your submission document. 
 
