@@ -92,6 +92,6 @@ Python says: Hello, World!
 2 + 2 = 4
 ```
 
-LAB 5 - STEP 6 - SUBMISSION ITEM #8
+## LAB 5 - STEP 6 - SUBMISSION ITEM #8
 
 Add screenshot of the Python code working successfully and a screenshot of the code list in an open editor.
