@@ -44,7 +44,7 @@ int main() {
 }
 ``` 
 
-LAB5 - STEP 4 - SUBMISSION ITEM#5 - Add a screenshot that shows your open editor (vi or nano) and that shows a listing of the code above.
+## LAB5 - STEP 4 - SUBMISSION ITEM#5 - Add a screenshot that shows your open editor (vi or nano) and that shows a listing of the code above.
 
  
 ## Compile the C Code
@@ -97,9 +97,9 @@ Now run the program:
 ./hello
 ```
 
-Do you know what the significance of the ./ is?  Try typing in "hello" by itself.  Does it run?
+Did it work? Do you know what the significance of the ./ is?  Try typing in "hello" by itself.  Does it run?
 
-LAB 5 - STEP 4 - SUBMISSION ITEM #6 
+## LAB 5 - STEP 4 - SUBMISSION ITEM #6 
 
 Research why ./ is necessary to run the compiled executable. Add your answer to your document.
  
@@ -114,6 +114,6 @@ echo $PATH
 Explain what you see after running the "echo $PATH" command.
 
  
-LAB 5 - STEP 4 - SUBMISSION ITEM #7
+## LAB 5 - STEP 4 - SUBMISSION ITEM #7
 
 Add a screenshot of the code working successfully.
