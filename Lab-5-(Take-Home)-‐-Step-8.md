@@ -54,6 +54,8 @@ Now run this code by doing this:
 
 LAB 5 - STEP 8 - SUBMISSION ITEM #11
 
+Screenshot showing you ran the program and it worked.
+
 Write a paragraph in which you explain how the above program works.
 
 Research the following:
