@@ -12,7 +12,7 @@ Most VM’s are going to be located in a datacenter far away. You’ll be requir
 
 Please make sure you submit everything asked for!
 
-## LAB 5 - STEP 1 - SUBMISSION #1:
+## LAB 5 - STEP 1 - SUBMISSION ITEM #1:
 
 Create a new Word Document and add the required screen shots to that document.  Give the document a descriptive name. 
 
