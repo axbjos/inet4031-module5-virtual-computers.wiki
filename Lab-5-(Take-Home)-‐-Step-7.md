@@ -35,7 +35,7 @@ python3 user-processing.py
 
 Again it should work without any issues
 
-## LAB 5 - STEP 7 - SUBMISSION ITEM #9
+## LAB 5 - STEP 7 - SUBMISSION ITEM #10
 
 Modify this program so it can run similar to the Python code in Step 6.
 
