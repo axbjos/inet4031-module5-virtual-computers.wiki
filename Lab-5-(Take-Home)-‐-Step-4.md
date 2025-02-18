@@ -44,7 +44,9 @@ int main() {
 }
 ``` 
 
-## LAB5 - STEP 4 - SUBMISSION ITEM#5 - Add a screenshot that shows your open editor (vi or nano) and that shows a listing of the code above.
+## LAB5 - STEP 4 - SUBMISSION ITEM#5
+
+Add a screenshot that shows your open editor (vi or nano) and that shows a listing of the code above.
 
  
 ## Compile the C Code
