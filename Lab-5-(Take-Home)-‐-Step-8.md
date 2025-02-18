@@ -34,7 +34,7 @@ Implement the prompt with the following text:
 
 **Please enter the file to process: **
 
-## LAB 5 - STEP 7 - SUBMISSION ITEM #10
+## LAB 5 - STEP 8 - SUBMISSION ITEM #11
 
 TWO Screenshots:  one of your code listing and one of the program working
 
@@ -52,7 +52,7 @@ Now run this code by doing this:
 ./user-processing2.py < user-list.txt
 ```
 
-LAB 5 - STEP 8 - SUBMISSION ITEM #11
+## LAB 5 - STEP 8 - SUBMISSION ITEM #12
 
 Screenshot showing you ran the program and it worked.
 
