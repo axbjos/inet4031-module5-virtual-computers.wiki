@@ -66,7 +66,7 @@ $ ./hello.sh
 Bash says: Hello, World!
 2 + 2 = 4
 
-LAB 5 - STEP 5 - SUBMISSION #7
+## LAB 5 - STEP 5 - SUBMISSION #8
 
 TWO Screenshots: 
 
