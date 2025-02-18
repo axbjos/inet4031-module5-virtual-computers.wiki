@@ -1,6 +1,6 @@
-# Step 3 - Command Line Editors
+# Step 3 - Create a New Directory
 
-In this step you will create a new directory in which to store code you will write using a Command Line Text Editor.
+In this step you will create a new directory in which to store code you will write for this lab.
 
 Create a new directory in your Home directory for your code.  Make sure you type in "cd" or "cd ~" which will take you back to your home directory.
 
