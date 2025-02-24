@@ -17,5 +17,5 @@ cd inet4031-lab5-code
 
 ## LAB 5 - STEP 3 - SUBMISSION ITEM #4
 
-Take screen of the above showing you created a new directory in your home directory.
+Take screen shot of the above showing you created a new directory in your home directory.  Add this to your submission document.
 
