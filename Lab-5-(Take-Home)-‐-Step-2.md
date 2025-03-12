@@ -14,13 +14,13 @@ NOTE: CTL+KEY means the Control key plus the other KEY, simultaneously. CTL-C fo
 
 Try each of these:
 
-UP/DOWN cycles through previously entered commands.
-LEFT/RIGHT moves the cursor on the command line.
-CTL+a moves the cursor to the beginning of the command line.
-CTL+e moves the cursor to the end of the command line.
-CTL+k deletes everything on the command line after the cursor.
-CTL+r, then start typing => searches previously entered commands.
-TAB auto-completes file and directory names on the command line.
+- UP/DOWN cycles through previously entered commands.
+- LEFT/RIGHT moves the cursor on the command line.
+- CTL+a moves the cursor to the beginning of the command line.
+- CTL+e moves the cursor to the end of the command line.
+- CTL+k deletes everything on the command line after the cursor.
+- CTL+r, then start typing => searches previously entered commands.
+- TAB auto-completes file and directory names on the command line.
 
 ## LAB 4 - STEP 2 - SUBMISSION ITEM #2
 
